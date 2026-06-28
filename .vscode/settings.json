@@ -1,0 +1,4 @@
+{
+    "zencoder.enableRepoIndexing": true,
+    "java.debug.settings.onBuildFailureProceed": true
+}
